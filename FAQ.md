@@ -8,7 +8,7 @@ There are plenty of other projects in this area to choose from which already ach
 
 ## Does Optifine work with this plugin?
 
-Client-side installed optifine is known to cause issues.
+Optifine is known to cause issues.
 
 
 ## Can I restrict players to using certain cosmetics?

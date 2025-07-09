@@ -166,7 +166,7 @@ dripleaf:
 ### Adding Custom Models
 
 > [!WARNING]
-> If you don't have a resource pack with custom model hats properly set up, this will not work.
+> If you don't have a resource pack properly set up, this will not work.
 
 For custom models, you'll need a `data` line.
 The data line should be set to the model data found in the resource pack model `.json`.
@@ -186,7 +186,7 @@ customHat:
 ### Text Formatting
 
 The hat's `name` and `description` can have custom text formats.
-To view formatting options see [the Minecraft wiki](https://minecraft.wiki/w/Formatting_codes#Sample_text).
+To view formatting options, see [the Minecraft wiki](https://minecraft.wiki/w/Formatting_codes#Sample_text).
 
 > [!NOTE]
 > The example `config.yml` uses `&f` instead of `§f`.\

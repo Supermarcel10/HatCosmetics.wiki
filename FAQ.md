@@ -55,9 +55,9 @@ On creative mode the hat items can be moved freely, but not placed again in the 
 Once the game mode is changed to survival, they disappear once clicked.
 
 
-## Players can't See the Custom Hats
+## Players Can't See the Custom Hats
 
-Having the server resource pack enabled is necessary for hats to be properly displayed
+Having the server resource pack enabled is necessary for hats to be properly displayed.
 Optifine is also known to be problematic.
 
 

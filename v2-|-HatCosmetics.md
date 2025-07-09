@@ -44,9 +44,9 @@ Tools such as Blender will work and will be _significantly_ harder.
 # Adding Resourcepack to Server
 
 There are a few ways to make your resourcepack accessible to others:
-- **SimpleResourcepack Plugin**: Semi-automated way to update your resourcepack, but requires an additional port on your container.
+- [**SimpleResourcepack Plugin**](v2-|-HatCosmetics#simpleresourcepack-plugin-recommended): Semi-automated way to update your resourcepack, but requires an additional port on your container.
 - [**Cloud Service Providers**](v2-|-HatCosmetics#cloud-service-provider): CSPs like Google Drive can hold and distribute your resourcepack.
-- **Manual Distribution**: For small or non-public servers you can manually send out the resource pack to your friends.
+- [**Manual Distribution**](v2-|-HatCosmetics#manual-distribution): For small or non-public servers you can manually send out the resource pack to your friends.
 
 
 ## [SimpleResourcepack Plugin](https://www.spigotmc.org/resources/simple-resourcepack.113476/) (RECOMMENDED)

@@ -45,7 +45,7 @@ Tools such as Blender will work and will be _significantly_ harder.
 
 There are a few ways to make your resourcepack accessible to others:
 - **SimpleResourcepack Plugin**: Semi-automated way to update your resourcepack, but requires an additional port on your container.
-- **Cloud Service Providers**: CSPs like Google Drive can hold and distribute your resourcepack.
+- [**Cloud Service Providers**](v2-|-HatCosmetics#cloud-service-provider): CSPs like Google Drive can hold and distribute your resourcepack.
 - **Manual Distribution**: For small or non-public servers you can manually send out the resource pack to your friends.
 
 
@@ -58,7 +58,7 @@ This requires an additional port!
 2. Configure and add resourcepack according to the [SimpleResourcepack wiki](https://github.com/TygodeVries/SimpleResourcepack/wiki).
 
 > [!NOTE]
-> HatCosmetics is looking to improve in v3 by optinally integrating with SRP and automatically updating the resourcepack for you.\
+> HatCosmetics is looking to improve in v3 by optinally integrating with SRP and automatically updating the resourcepack for you.
 > Keep an eye out for future updates and announcements!
 
 

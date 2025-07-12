@@ -130,11 +130,11 @@ Note that this is the [Material](https://hub.spigotmc.org/javadocs/spigot/org/bu
 > Follow these steps as closely as possible if this is your first attempt.
 
 To add custom model hats, edit the `feather.json`.
-```
-	"overrides": [
-		{"predicate": {"custom_model_data":1000101}, "model": "hatcosmetics/staff_hat"},
-                {"predicate": {"custom_model_data":1000102}, "model": "hatcosmetics/disguise"}
-	]
+```json
+"overrides": [
+	{"predicate": {"custom_model_data":1000101}, "model": "hatcosmetics/staff_hat"},
+	{"predicate": {"custom_model_data":1000102}, "model": "hatcosmetics/disguise"}
+]
 ```
 
 Each cosmetic will need it's own separate `predicate` override.

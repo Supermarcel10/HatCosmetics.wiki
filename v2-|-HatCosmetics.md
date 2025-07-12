@@ -149,7 +149,7 @@ Each predicate must have a unique `custom_model_data` across all resourcepacks (
 
 
 
-# Adding Resourcepack to Server
+## Adding Resourcepack to Server
 
 There are a few ways to make your resourcepack accessible to others:
 - [**SimpleResourcepack Plugin**](v2-|-HatCosmetics#simpleresourcepack-plugin-recommended): Semi-automated way to update your resourcepack, but requires an additional port on your container.
@@ -157,7 +157,7 @@ There are a few ways to make your resourcepack accessible to others:
 - [**Manual Distribution**](v2-|-HatCosmetics#manual-distribution): For small or non-public servers, you can manually send out the resourcepack to your friends.
 
 
-## [SimpleResourcepack Plugin](https://www.spigotmc.org/resources/simple-resourcepack.113476/) (RECOMMENDED)
+### [SimpleResourcepack Plugin](https://www.spigotmc.org/resources/simple-resourcepack.113476/) (RECOMMENDED)
 
 SimpleResourcepack is a plugin that allows self-hosting resourcepack(s) on the same container/machine as your server.
 This requires an additional port!
@@ -170,7 +170,7 @@ This requires an additional port!
 > Keep an eye out for future updates and announcements!
 
 
-## Cloud Service Provider
+### Cloud Service Provider
 
 One easy way to share your resourcepack is via cloud service providers.
 
@@ -192,7 +192,7 @@ In order to set this up:
 4. Navigate to the `server.properties` configuration of your Minecraft server, and set the `resource-pack=` value to the URL.
 
 
-## Manual Distribution
+### Manual Distribution
 
 It may be possible that you do not want your resourcepack public, such as for small friend servers.
 In such cases, you can manually give the resourcepacks to the players, and this will also work.
